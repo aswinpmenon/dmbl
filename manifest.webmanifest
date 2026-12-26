@@ -1,0 +1,18 @@
+{
+  "name": "DMBL",
+  "short_name": "DMBL",
+  "description": "Log workouts and see your progress.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#dedddb",
+  "theme_color": "#dedddb",
+  "categories": ["fitness", "health"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
