@@ -1,7 +1,7 @@
 // The app shell is stored whole per version; pictures and films are kept across versions.
-const SHELL = 'dmbl-shell-6487f86ce6d6'
+const SHELL = 'dmbl-shell-0cf82a436066'
 const IMAGES = 'dmbl-media-3'
-const FILES = ["assets/index-BlQMDiZf.css","assets/index-DypXI8fL.js","fonts/DMBLMono-Medium.woff2","fonts/DMBLMono-Regular.woff2","fonts/DMBLSans-Light.woff2","fonts/DMBLSans-Medium.woff2","fonts/DMBLSans-Regular.woff2","fonts/DMBLSans-SemiBold.woff2","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"]
+const FILES = ["assets/index-CMRL--jX.css","assets/index-b2loAAwO.js","fonts/DMBLMono-Medium.woff2","fonts/DMBLMono-Regular.woff2","fonts/DMBLSans-Light.woff2","fonts/DMBLSans-Medium.woff2","fonts/DMBLSans-Regular.woff2","fonts/DMBLSans-SemiBold.woff2","icon-180.png","icon-192.png","icon-512.png","icon-maskable.png","index.html","manifest.webmanifest"]
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(SHELL).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()))
